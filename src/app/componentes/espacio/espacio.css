@@ -1,0 +1,88 @@
+/* Estilo general */
+* {
+  text-align: center;
+}
+/*labels*/
+#le, #la, #ld, #op {
+  width: 400px;
+  font-size: 25px;
+  font-weight: bold;
+}
+/*inputs que direccionan a otras páginas*/
+#fspace, #lclass, #lday {
+  width: 200px;
+  height: 35px;
+  font-weight: bold;
+}
+
+/* Botones */
+#re, #mod, #his, #lim, #eli {
+  width: 200px;
+  height: 35px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+#ex{
+  width: 200px;
+  height: 35px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  background-color: #930000;
+  font-weight: bold;
+}
+
+/* Herramientas alineadas verticalmente */
+.opciones {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-top: 10px;
+}
+
+/* Tabla de horarios */
+.tabla-horarios {
+  width: 100%;
+  margin-top: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  font-weight: bold;
+}
+
+.tabla-horarios th,
+.tabla-horarios td {
+  border: 1px solid #930000;
+  padding: 8px;
+  text-align: center;
+}
+
+.tabla-horarios th {
+  background-color: #ccc;
+  font-weight: bold;
+}
+
+#lis{
+    font-size: 20px;
+}
+.si {
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+  margin-top: 10px;
+}
+/*Labels solo para hacer espacio*/
+#la1, #la2, #la3{
+  display: flex;
+  justify-content: right;
+  gap: 80px;
+  margin-top: 10px;
+}
+
+.but{
+    text-align: right;
+}

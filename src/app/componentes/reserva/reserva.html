@@ -1,0 +1,70 @@
+<div id="fondo">
+  <div class="p-5 bg-info text-white rounded">
+    <h1 id="login">Asignar Reservación</h1>
+  </div>
+
+  <form method="post">
+    <label for="sub">Se deben llenar todos los campos</label><br><br>
+
+    <div class="row">
+      <!-- Columna izquierda -->
+      <div class="col-md-6">
+        <label id="lu" for="usuario">Usuario:</label>
+        <input type="text" id="usuario" name="usuario"><br><br>
+
+        <label id="la" for="admin">Administrador:</label>
+        <input type="text" id="admin" name="admin"><br><br>
+
+        <label id="ld" for="tipoEspacio">Tipo de Espacio:</label>
+        <select id="tipoEspacio" name="tipoEspacio">
+          <option value="Aula">Aula</option>
+          <option value="Laboratorio">Laboratorio</option>
+          <option value="Sala Audiovisual">Sala Audiovisual</option>
+          <option value="Sala de Juntas">Sala de Juntas</option>
+        </select><br><br>
+
+        <label id="ld" for="espacio">Seleccionar Aula:</label>
+        <select id="espacio" name="espacio">
+          <option value="Aula 6">Aula 6</option>
+          <option value="Laboratorio II">Laboratorio II</option>
+          <option value="Laboratorio WAN">Laboratorio WAN</option>
+          <option value="Aula 12">Aula 12</option>
+        </select><br><br>
+
+        <label id="ld" for="grupo">ID Grupo:</label>
+        <input type="text" id="grupo" name="grupo"><br><br>
+
+        <label id="ld" for="tipoReserva">Tipo de Reservación:</label>
+        <select id="tipoReserva" name="tipoReserva">
+          <option value="ExtraClase">ExtraClase</option>
+          <option value="Clase">Clase</option>
+          <option value="Evento">Evento</option>
+        </select><br><br>
+      </div>
+
+      <!-- Columna derecha -->
+      <div class="col-md-6">
+        <label id="ld" for="fecha">Fecha (aa-mm-dd):</label>
+        <input type="date" id="fecha" name="fecha"><br><br>
+
+        <label id="ld" for="horaInicio">Hora de Inicio:</label>
+        <input type="time" id="horaInicio" name="horaInicio"><br><br>
+
+        <label id="ld" for="horaFin">Hora de Fin:</label>
+        <input type="time" id="horaFin" name="horaFin"><br><br>
+
+        <label id="ld" for="actividad">Actividad:</label>
+        <input type="text" id="actividad" name="actividad"><br><br>
+
+        <label id="ld" for="personas">No. de personas que ingresan:</label>
+        <input type="number" id="personas" name="personas"><br><br>
+      </div>
+    </div>
+
+    <!-- Botones finales -->
+    <div class="si">
+      <input id="re" type="submit" value="Agregar">
+      <input id="ex" type="button" value="Salir" onclick="location.href='/consulta'">
+    </div><br><br><br><br>
+  </form>
+</div>

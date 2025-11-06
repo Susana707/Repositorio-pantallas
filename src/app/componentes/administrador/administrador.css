@@ -1,0 +1,75 @@
+*{
+    text-align: center;
+}
+
+#admin{
+    text-align: center;
+    font-size: 50px;
+}
+
+#ln{
+    width: 400px;
+    font-size: 25px;
+    font-weight: bold;
+}
+#li{
+    width: 400px;
+    font-size: 25px;
+    font-weight: bold;
+}
+#lc{
+    width: 400px;
+    font-size: 25px;
+    font-weight: bold;
+}
+#lco{
+    width: 400px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+#fname{
+    width: 330px;
+    height: 35px;
+    font-weight: bold;
+}
+#lid{
+    width: 330px;
+    height: 35px;
+    font-weight: bold;
+}
+#fc{
+    width: 330px;
+    height: 35px;
+    font-weight: bold;
+}
+#lpass{
+    width: 330px;
+    height: 35px;
+    font-weight: bold;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+
+#reg, #can {
+  width: 200px;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+
+#in{
+    width: 200px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+#pre{
+    font-size: 23px;
+}

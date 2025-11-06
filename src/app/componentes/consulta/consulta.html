@@ -1,0 +1,91 @@
+<div id="fondo">
+  <div class="p-5 bg-info text-white rounded">
+    <h1 id="login">Pantalla Principal</h1>
+  </div>
+
+  <div class="row">
+    <!-- Sección principal -->
+    <div class="col-md-9">
+      <form method="post">
+        <br>
+        <div id="hor">
+        <label id="le" for="fspace">Espacio: </label>
+        <select id="fspace" name="fspace">
+          <option value="Aula">Aula</option>
+          <option value="Laboratorio">Laboratorio</option>
+          <option value="Sala Audiovisual">Sala Audiovisual</option>
+          <option value="Sala de Juntas">Sala de Juntas</option>
+        </select><br>
+
+        <label id="la" for="lclass">Aula: </label>
+        <select id="lclass" name="lclass">
+          <option value="Aula 12">Aula 12</option>
+          <option value="Laboratorio WAN">Laboratorio WAN</option>
+          <option value="Sala Audiovisual">Sala Audiovisual</option>
+          <option value="Aula 5">Aula 5</option>
+        </select><br>
+
+        <label id="ld" for="lday">Día: </label>
+        <select id="lday" name="lday">
+          <option value="Lunes">Lunes</option>
+          <option value="Martes">Martes</option>
+          <option value="Miércoles">Miércoles</option>
+          <option value="Jueves">Jueves</option>
+          <option value="Viernes">Viernes</option>
+        </select><br><br>
+
+        <input id="m" type="submit" value="Mostrar">
+        <form action="/espacio">
+        <input id="m" type="submit" value="Dar de alta un espacio">
+        </form>
+        </div>
+
+        <!-- Tabla de horarios -->
+        <table class="tabla-horarios">
+          <thead>
+            <tr>
+              <th>Hora</th>
+              <th>Grupo</th>
+              <th>Docente</th>
+              <th>Motivo</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Puedes generar dinámicamente estas filas si lo deseas -->
+            <tr><td>08:00 - 08:50</td><td></td><td></td><td></td></tr>
+            <tr><td>09:00 - 09:50</td><td></td><td></td><td></td></tr>
+            <tr><td>10:00 - 10:50</td><td></td><td></td><td></td></tr>
+            <tr><td>11:00 - 11:50</td><td></td><td></td><td></td></tr>
+            <tr><td>12:20 - 13:10</td><td></td><td></td><td></td></tr>
+            <tr><td>13:15 - 14:05</td><td></td><td></td><td></td></tr>
+            <tr><td>14:10 - 15:00</td><td></td><td></td><td></td></tr>
+            <tr><td>15:10 - 16:00</td><td></td><td></td><td></td></tr>
+            <tr><td>16:00 - 17:00</td><td>GTI0111</td><td>Polo</td><td>R1 de Primero</td></tr>
+            <tr><td>17:00 - 18:00</td><td></td><td></td><td></td></tr>
+            <tr><td>18:00 - 19:00</td><td></td><td></td><td></td></tr>
+            <tr><td>19:00 - 20:00</td><td></td><td></td><td></td></tr>
+            <tr><td>20:00 - 21:00</td><td></td><td></td><td></td></tr>
+            <tr><td>21:00 - 22:00</td><td></td><td></td><td></td></tr>
+          </tbody>
+        </table>
+      </form>
+    </div>
+
+    <!-- Herramientas -->
+    <div class="col-md-3 herramientas">
+      <label id="her">Herramientas</label>
+      <form action="/reserva">
+        <input id="re" type="submit" value="Reservar un Espacio">
+      </form>
+      <form action="/modificar">
+        <input id="mod" type="submit" value="Modificar Reservación">
+      </form>
+      <form action="/historial">
+        <input id="his" type="submit" value="Ver Historial">
+      </form>
+      <form action="/login">
+        <input id="ex" type="submit" value="Salir">
+      </form>
+    </div>
+  </div>
+</div>

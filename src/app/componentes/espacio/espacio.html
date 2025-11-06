@@ -1,0 +1,103 @@
+<div id="fondo">
+  <div class="p-5 bg-info text-white rounded">
+    <h1 id="login">Alta Espacios</h1>
+  </div>
+
+  <div class="row">
+    <!-- Sección principal -->
+    <div class="col-md-9">
+      <form method="post">
+        <br>
+        <div class="la1">
+        <label id="le" for="fspace">ID del Espacio: </label>
+        <select id="fspace" name="fspace">
+          <option value="Aula"></option>
+          <option value="Laboratorio II"></option>
+          <option value="Sala Audiovisual"></option>
+          <option value="Sala de Juntas"></option>
+        </select><br>
+    </div>
+
+
+        <div class="si">
+        <label id="la" for="lclass">Nombre del Espacio: </label>
+        <select id="lclass" name="lclass">
+          <option value="Aula 12"></option>
+          <option value="Laboratorio WAN"></option>
+          <option value="Sala Audiovisual"></option>
+          <option value="Aula 5"></option>
+        </select><br>
+        </div>
+
+        <div class="la2">
+        <label id="ld" for="lday">Tipo: </label>
+        <select id="lday" name="lday">
+          <option value="Aula"></option>
+          <option value="Laboratorio"></option>
+          <option value="Sala Audiovisual"></option>
+          <option value="Sala de Juntas"></option>
+        </select><br>
+        </div>
+
+        <div class="la3">
+        <label id="ld" for="lday">Capacidad: </label>
+        <select id="lday" name="lday">
+          <option value=30></option>
+          <option value=80></option>
+          <option value=24></option>
+          <option value=28></option>
+        </select><br><br>
+    </div>
+    
+        <a id="lis">Lista de Espacios Actuales</a>
+        <!-- Tabla de horarios -->
+        <table class="tabla-horarios">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Tipo</th>
+              <th>Capacidad</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Datos de las tablas -->
+            <tr><td>Aula 6</td><td>Aula 6</td><td>Aula</td><td>28</td></tr>
+            <tr><td>Laboratorio II</td><td>Laboratrio II</td><td>Laboratorio</td><td>24</td></tr>
+            <tr><td>Sala Audiovisual</td><td>Sala Audiovisual</td><td>Sala Audiovisual</td><td>80</td></tr>
+            <tr><td>Laboratorio WAN</td><td>Laboratorio WAN</td><td>Laboratorio</td><td>24</td></tr>
+            <tr><td>Sala de Juntas</td><td>Sala de Juntas</td><td>Sala de Juntas</td><td>30</td></tr>
+            <tr><td>Aula 12</td><td>Aula 12</td><td>Aula</td><td>28</td></tr>
+          </tbody>
+        </table>
+      </form>
+    </div>
+    
+    <!-- Opciones -->
+    <div class="col-md-3 opciones">
+      <label id="op">Opciones: </label>
+      <br>
+
+      <!--Boton de Limpiar-->
+        <div id="but">
+        <input id="lim" type="submit" value="Limpiar"></div>
+
+      <form action="/consulta">
+        <input id="re" type="submit" value="Guardar">
+      </form>
+      <form action="/modificar">
+        <input id="mod" type="submit" value="Actualizar">
+      </form>
+      
+        <input id="his" type="submit" value="Buscar">
+
+      <form action="/consulta">
+        <input id="eli" type="submit" value="Eliminar">
+      </form>
+      <form action="/consulta">
+        <input id="ex" type="submit" value="Salir">
+      </form>
+      <br><br><br><br><br><br><br><br><br>
+    </div>
+  </div>
+</div>

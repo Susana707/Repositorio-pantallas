@@ -1,0 +1,34 @@
+*{
+    text-align: center;
+}
+
+#login{
+    text-align: center;
+    font-size: 50px;
+}
+
+#in{
+    width: 200px;
+    font-size: 25px;
+}
+
+#reg{
+    width: 200px;
+    font-size: 25px;
+}
+
+#fname{
+    width: 330px;
+    height: 35px;
+}
+#lpass{
+    width: 330px;
+    height: 35px;
+}
+
+#ln{
+    font-size: 35px;
+}
+#lp{
+    font-size: 35px;
+}

@@ -1,0 +1,34 @@
+<div id="fondo">
+  <div class="p-4 bg-info text-white rounded">
+    <h1 id="admin">Registrar administrador</h1>
+    
+  </div>
+<div>
+    <form action="/consulta">
+  <label for="sub">Complete los siguientes campos:</label><br><br>
+
+  <label id="ln" for="fname">Nombre Completo: </label><br>
+  <input type="text" id="fname" name="fname"><br><br>
+
+  <label id="li" for="lid">Id de Empleado: </label><br>
+  <input type="text" id="lid" name="lid"><br><br>
+
+  <label id="lc" for="fc">Correo: </label><br>
+  <input type="text" id="fc" name="fc"><br><br>
+
+  <label id="lco" for="lpass">Contraseña: </label><br>
+  <input type="text" id="lpass" name="lpass"><br><br>
+
+  <div class="botones">
+    <input id="reg" type="submit" value="Registrarse">
+    <button id="can" type="button" onclick="location.href='/login'">Cancelar</button>
+  </div>
+</form>
+
+<br>
+
+<form action="/login">
+  <label id="pre">¿Ya tiene cuenta?</label><br>
+  <input id="in" type="submit" value="Iniciar Sesión"><br><br>
+</form> 
+</div>
